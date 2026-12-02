@@ -29,7 +29,7 @@ var SCHEDULE =
     {"series": "ai-basic-math", "idx": 1, "topic": "Математика. Часть 1"},
     {"series": "ai-basic-math", "idx": 2, "topic": "Математика. Часть 2"},
     {"series": "ai-basic-math", "idx": 3, "topic": "Математика. Часть 3"},
-    {"series": "ai-basic-math", "idx": 4, "topic": "Математика. Часть 4"},
+    {"series": "ai-basic-math", "idx": 4, "date": "2026-12-13", "topic": "Математика. Часть 4"},
     {"series": "ai-basic-math", "idx": 5, "topic": "Математика. Часть 5"},
     {"series": "ai-basic-math", "idx": 6, "topic": "Математика. Часть 6"},
     {"series": "ai-basic-math", "idx": 7, "topic": "Математика. Часть 7"},
