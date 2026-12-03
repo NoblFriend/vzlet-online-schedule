@@ -36,7 +36,7 @@ var SCHEDULE =
     {"series": "ai-basic-ml", "idx": 1, "topic": "ML. Часть 1"},
     {"series": "ai-basic-ml", "idx": 2, "topic": "ML. Часть 2"},
     {"series": "ai-basic-ml", "idx": 3, "topic": "ML. Часть 3"},
-    {"series": "ai-basic-ml", "idx": 4, "topic": "ML. Часть 4"},
+    {"series": "ai-basic-ml", "idx": 4, "date": "2026-12-05", "time": "15:30", "topic": "ML. Часть 4"},
     {"series": "ai-basic-ml", "idx": 5, "topic": "ML. Часть 5"},
     {"series": "ai-basic-ml", "idx": 6, "topic": "ML. Часть 6"},
     {"series": "ai-basic-ml", "idx": 7, "topic": "ML. Часть 7"},
